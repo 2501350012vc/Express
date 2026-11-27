@@ -1,6 +1,6 @@
 var express = require('express');
 var router = express.Router();
-// このPCのNode.jsはSRVレコードのDNS解決に失敗するため、パブリックDNSを明示指定
+// SRVレコードのDNS解決に失敗するため、パブリックDNSを明示指定
 const dns = require('dns');
 dns.setServers(['8.8.8.8', '1.1.1.1']);
 // 接続情報を設定
